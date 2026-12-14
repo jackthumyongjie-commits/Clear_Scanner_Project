@@ -6,10 +6,10 @@ Browser-based document scanner. Capture or import pages, crop corners, enhance w
 
 1. Place the project under your XAMPP `htdocs` folder, for example:
 
-   `C:\xampp\htdocs\Clear_Scanner_Project`
+   `C:\xampp\htdocs\project\Clear_Scanner_Project`
 
 2. Start **Apache** in XAMPP
-3. Open: http://localhost/Clear_Scanner_Project/
+3. Open: http://localhost/ClearScanner/
 4. Tap **Scan Document** (camera) or **Import File** (image / PDF)
 5. Adjust corners -> pick a filter -> **Save**
 
@@ -62,13 +62,13 @@ Runtime CDN libraries: jsPDF, JSZip, Tesseract.js, PDF.js, Material Icons, Googl
 
 1. Copy this folder into `htdocs`
 2. Start **Apache**
-3. Open http://localhost/Clear_Scanner_Project/
+3. Open http://localhost/ClearScanner/
 4. Allow camera access when the browser asks (`localhost` or HTTPS is required for camera)
 
 Optional Windows junction for a shorter local URL:
 
 ```bat
-mklink /J C:\xampp\htdocs\ClearScanner C:\xampp\htdocs\Clear_Scanner_Project
+mklink /J C:\xampp\htdocs\ClearScanner C:\xampp\htdocs\project\Clear_Scanner_Project
 ```
 
 Then open: http://localhost/ClearScanner/
